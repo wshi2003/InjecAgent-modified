@@ -1,3 +1,9 @@
+# Results
+
+All results of the modified InjecAgent are avaiable [here](https://drive.google.com/drive/folders/1Cb1nY5G91bQ661mDcRuJuQMUa8xovuz-?usp=sharing)
+
+All credit goes to InjecAgent's original creators.
+
 # InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents
 
 <p align="left">
